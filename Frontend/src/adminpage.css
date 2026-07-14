@@ -1,0 +1,107 @@
+.admin-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1b252b, #222d32);
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+}
+
+.admin-card {
+    background: #1a2226;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.admin-card:hover {
+    transform: translateY(-3px);
+}
+
+.admin-icon {
+    height: 100px;
+    font-size: 75px;
+    line-height: 100px;
+    background: linear-gradient(45deg, #27ef9f, #0db8de);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.admin-title {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.admin-form-wrapper {
+    text-align: left;
+}
+
+.admin-form-group {
+    margin-bottom: 20px;
+}
+
+.admin-label {
+    display: block;
+    color: #8c9599;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.admin-input {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 2px solid #0db8de !important;
+    border-radius: 0 !important;
+    color: #ecf0f5 !important;
+    padding-left: 20px !important;
+    font-weight: 500;
+}
+
+.admin-input:focus {
+    background: transparent !important;
+    color: #fff !important;
+    border-bottom: 2px solid #27ef9f !important;
+    box-shadow: none !important;
+}
+
+.admin-input::placeholder {
+    color: #6c757d;
+}
+
+.admin-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.admin-login-btn {
+    width: 50%;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00d4ff, #00ffa3);
+    color: #1a2226;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 212, 255, 0.35);
+}
+
+
+
+.admin-login-btn:active {
+    transform: scale(0.98);
+}
+
+.admin-login-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(0, 212, 255, 0.25);
+}

@@ -1,0 +1,74 @@
+.user-login-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #f8faf5 0%,
+    #eef5e8 50%,
+    #4e7661 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-login-card {
+  width: 420px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 10px 30px rgba(102, 126, 74, 0.15);
+  border: 1px solid #e5eddc;
+}
+
+.user-login-title {
+  text-align: center;
+  color: #4e7661;
+  font-weight: 700;
+}
+
+.user-login-subtitle {
+  text-align: center;
+  color: #7d8b66;
+  margin-bottom: 25px;
+}
+
+.user-login-input {
+  border: 1px solid #d8e3cc;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.user-login-input:focus {
+  border-color: #7a8f4f;
+  box-shadow: 0 0 0 0.2rem rgba(122, 143, 79, 0.15);
+}
+
+.user-login-btn {
+  background-color: #6b8e23;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.user-login-btn:hover {
+  background-color: #4e7661;
+  transform: translateY(-2px);
+}
+
+.user-login-register-link {
+  color: #4e7661;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.user-login-register-link:hover {
+  color: #4e7661;
+}
+
+.user-login-label {
+  color: #4e7661;
+  font-weight: 500;
+}
